@@ -41,15 +41,10 @@ export function Testimonials() {
                 }}
               >
                 <span
-                  className="text-6xl leading-none mb-3 block select-none"
-                  style={{
-                    color: "var(--cta)",
-                    fontFamily: "Georgia, serif",
-                    opacity: 0.5,
-                  }}
-                  aria-hidden="true"
+                  className="self-start text-xs px-3 py-1 rounded-full mb-5"
+                  style={{ backgroundColor: "var(--cta-dim)", color: "var(--cta)", fontFamily: "var(--font-noto-sans)" }}
                 >
-                  &ldquo;
+                  {card.source}
                 </span>
                 <p
                   className="text-base leading-relaxed flex-1"
@@ -62,13 +57,9 @@ export function Testimonials() {
                 </p>
                 <p
                   className="text-xs mt-6 pt-4"
-                  style={{
-                    color: "var(--text-muted)",
-                    fontFamily: "var(--font-dm-mono)",
-                    borderTop: "1px solid var(--line)",
-                  }}
+                  style={{ color: "var(--text-muted)", fontFamily: "var(--font-noto-sans)", borderTop: "1px solid var(--line)" }}
                 >
-                  - {card.source}
+                  {lang === "ko" ? "자주 듣는 고민을 모은 예시예요" : "A composite of common concerns"}
                 </p>
               </div>
             </FadeUp>

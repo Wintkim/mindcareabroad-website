@@ -272,23 +272,23 @@ export const content = {
     },
   },
   testimonials: {
-    eyebrow: { ko: "후기", en: "Testimonials" },
+    eyebrow: { ko: "이런 마음으로 찾아오세요", en: "Why people reach out" },
     heading: {
-      ko: "함께한 분들의 이야기",
-      en: "What others have shared",
+      ko: "이런 고민으로 많이 찾아오세요",
+      en: "Common reasons people get in touch",
     },
     cards: [
       {
-        text: "상담 후 처음으로 내 감정에 이름을 붙일 수 있었어요. 그동안 혼자 이게 뭔지도 모르고 버텨왔던 것 같아요.",
-        source: "독일 거주 · 30대",
+        text: "말은 통하는데, 마음은 안 통하는 느낌이에요. 내 감정을 한국어로 다 꺼낼 곳이 없어요.",
+        source: "해외살이 외로움",
       },
       {
-        text: "말하지 않아도 알아주는 느낌이 있었어요. 한국어로 이야기할 수 있다는 것만으로도 완전히 달랐어요.",
-        source: "오스트리아 거주 · 20대",
+        text: "사랑하는데 같은 싸움이 반복돼요. 누가 맞는지보다, 왜 매번 같은 곳에서 막히는지 알고 싶어요.",
+        source: "국제커플·관계",
       },
       {
-        text: "혼자가 아니라는 걸 처음으로 느꼈어요. 여기 연락하길 잘했다고 생각해요.",
-        source: "영국 거주 · 30대",
+        text: "이 정도로 상담을 받아도 되는지 모르겠어요. 그냥 설명하기 어려운 마음이 계속 남아 있어요.",
+        source: "감정 정리·자존감",
       },
     ],
   },

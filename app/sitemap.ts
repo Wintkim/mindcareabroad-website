@@ -8,5 +8,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/`,
       lastModified: new Date("2026-07-03"),
     },
+    {
+      url: `${siteUrl}/start`,
+      lastModified: new Date("2026-12-14"),
+    },
   ];
 }
